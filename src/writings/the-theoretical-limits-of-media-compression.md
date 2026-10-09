@@ -1,6 +1,6 @@
 ---
 title: "The Theoretical Limits of Media Compression"
-description: "How thermodynamic systems explains codec tuning"
+description: "Applying thermodynamic systems knowledge to codec tuning"
 date: "2026-04-18"
 type: "Technical"
 mathjax: true
